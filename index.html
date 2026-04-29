@@ -34,7 +34,7 @@
                         <li class="nav-item"><a class="nav-link" href="#about">Sobre</a></li>
 
                         <li class="nav-item"><a class="nav-link" href="#contact">Me encontre</a></li>
-                        <li class="nav-item"><a class="nav-link" href="#cms">CMS</a></li>
+                        <li class="nav-item"><a class="nav-link" href="cms.html">CMS</a></li>
 
                     </ul>
                 </div>
@@ -182,50 +182,6 @@
                 <a class="btn btn-light btn-xl" href="https://startbootstrap.com/theme/creative/">Download Now!</a>
             </div>
         </section> -->
-        <!-- CMS-->
-
-        <section class="page-section bg-light" id="cms">
-            <div class="container px-4 px-lg-5">
-                <div class="d-flex justify-content-between align-items-center mb-3">
-                    <h2 class="mt-0">Painel de instrumentos</h2>
-                    <button class="btn btn-primary" id="cms-open" data-bs-toggle="modal" data-bs-target="#cmsModal">Abrir CMS</button>
-                </div>
-                <p class="text-muted mb-0">Use este painel para cadastrar, remover e atualizar os instrumentos do portfólio sem editar código.</p>
-            </div>
-        </section>
-
-        <div class="modal fade" id="cmsModal" tabindex="-1" aria-hidden="true">
-          <div class="modal-dialog modal-lg modal-dialog-scrollable">
-            <div class="modal-content">
-              <div class="modal-header">
-                <h5 class="modal-title">CMS - Portfólio</h5>
-                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-              </div>
-              <div class="modal-body">
-                <div id="cms-login">
-                  <form id="cms-login-form">
-                    <label for="cms-password" class="form-label">Senha do CMS</label>
-                    <input class="form-control mb-2" type="password" id="cms-password" required>
-                    <small class="text-muted">Senha padrão: <code>abidias123</code> (troque depois no código).</small>
-                    <button class="btn btn-primary mt-3" type="submit">Entrar</button>
-                  </form>
-                </div>
-                <div id="cms-panel" class="d-none">
-                  <form id="cms-add-form" class="row g-2">
-                    <div class="col-md-6"><input class="form-control" name="name" placeholder="Nome do instrumento" required></div>
-                    <div class="col-md-6"><input class="form-control" name="category" placeholder="Categoria" required></div>
-                    <div class="col-md-6"><input class="form-control" name="image" placeholder="URL da miniatura" required></div>
-                    <div class="col-md-6"><input class="form-control" name="fullImage" placeholder="URL da imagem grande"></div>
-                    <div class="col-12"><button class="btn btn-success" type="submit">Adicionar instrumento</button></div>
-                  </form>
-                  <hr>
-                  <ul class="list-group" id="cms-list"></ul>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
         <!-- Contact-->
         <section class="page-section" id="contact">
             <div class="container px-4 px-lg-5">
@@ -311,7 +267,6 @@
         <script src="https://cdnjs.cloudflare.com/ajax/libs/SimpleLightbox/2.1.0/simpleLightbox.min.js"></script>
         <!-- Core theme JS-->
         <script src="js/scripts.js"></script>
-        <script src="js/cms.js"></script>
         <!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *-->
         <!-- * *                               SB Forms JS                               * *-->
         <!-- * * Activate your form at https://startbootstrap.com/solution/contact-forms * *-->

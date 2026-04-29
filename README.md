@@ -1,13 +1,18 @@
 # AbidiasSite
 
-Site institucional com um CMS simples para gerenciamento do portfólio de instrumentos.
+Este repositório agora inclui um **CMS separado** para cadastrar os instrumentos do site.
 
-## Como usar o CMS
+## Arquivos principais
 
-1. Abra o site e vá na seção **CMS**.
-2. Clique em **Abrir CMS**.
-3. Entre com a senha padrão: `abidias123`.
-4. Cadastre instrumentos com nome, categoria e URL da imagem.
-5. Remova instrumentos pelo botão **Excluir**.
+- `index.html`: página pública do site.
+- `cms.html`: painel administrativo (CRUD) de instrumentos.
+- `js/cms-admin.js`: lógica do CMS (salvar, editar, excluir, importar e exportar JSON).
 
-> Os dados são salvos no navegador (LocalStorage). Para um CMS multiusuário real, o próximo passo é conectar em backend/API.
+## Fluxo recomendado
+
+1. Abra `cms.html` para manter os instrumentos atualizados.
+2. Cadastre/edite/exclua itens.
+3. Clique em **Exportar JSON** para gerar `instrumentos.json`.
+4. Publique esse JSON onde seu site em produção possa consumi-lo.
+
+> Esta base é client-side (LocalStorage) e serve como CMS leve. Se quiser multiusuário com login real, o próximo passo é conectar com Supabase/Firebase/Strapi.
